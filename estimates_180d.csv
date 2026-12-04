@@ -1,0 +1,4 @@
+approach,death_by_180
+count early-censored as survivors,0.2976588628762542
+drop early-censored patients,0.4635416666666667
+Kaplan-Meier,0.345707324816377

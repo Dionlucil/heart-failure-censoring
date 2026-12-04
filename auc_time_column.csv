@@ -1,0 +1,7 @@
+model,features,auc_mean,auc_sd
+logistic regression,clinical columns only,0.7684785943517329,0.06294411912302879
+logistic regression,clinical columns + time,0.870146566110398,0.04070438938361104
+logistic regression,time alone,0.836561986521181,0.04719564315348145
+random forest,clinical columns only,0.7941517008985879,0.05105980650955247
+random forest,clinical columns + time,0.9148209242618742,0.035938741503446635
+random forest,time alone,0.8496870186136073,0.055193378200738746
